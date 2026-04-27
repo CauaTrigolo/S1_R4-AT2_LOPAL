@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="atv2"/>
+        <attribute name="authors" value="I1HSA"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 11:39:27 "/>
+        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODIzOzIwMjYtMDQtMTM7IjEwOjA4OjQwICI7MjQwNA=="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODIzOzIwMjYtMDQtMTM7IjExOjM5OjI3ICI7MjsyNTIz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ValorCompra, Cashback, Total, Desconto" type="Real" array="False" size=""/>
+            <output expression="&quot;Insira o valor da compra: &quot;" newline="True"/>
+            <input variable="ValorCompra"/>
+            <if expression="ValorCompra&gt;=150">
+                <then>
+                    <assign variable="Desconto" expression="ValorCompra*0.02"/>
+                    <assign variable="Total" expression="ValorCompra - Desconto"/>
+                    <output expression="&quot;O valor da sua compra com desconto foi &quot; &amp;Desconto" newline="True"/>
+                    <output expression="&quot;Total da compra foi &quot; &amp;Total" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="Cashback" expression="ValorCompra*0.02"/>
+                    <output expression="&quot;Valor do Cashback foi: &quot; &amp;Cashback" newline="True"/>
+                    <output expression="&quot;Valor da Compra foi: &quot; &amp;ValorCompra" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
